@@ -4,6 +4,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:portfolio/src/constants/sizes.dart';
 import 'package:portfolio/src/features/personal_info/data/personal_info_repository.dart';
 import 'package:portfolio/src/features/personal_info/presentation/widgets/contact_bar.dart';
+import 'package:portfolio/src/features/personal_info/presentation/widgets/resume_button.dart';
 import 'package:portfolio/src/localization/generated/locale_keys.g.dart';
 
 class PersonalInfoTablet extends ConsumerWidget {
@@ -36,6 +37,8 @@ class PersonalInfoTablet extends ConsumerWidget {
           backgroundImage: const AssetImage('assets/images/pfp.png'),
         ),
         gapH64,
+        const ResumeButton(),
+        gapH16,
         ContactBar(contacts: contacts.toList()),
       ],
     );

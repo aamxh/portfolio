@@ -1,17 +1,13 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:portfolio/src/constants/sizes.dart';
-import 'package:portfolio/src/features/personal_info/domain/resume.dart';
-import 'package:portfolio/src/features/personal_info/presentation/widgets/resume_language_dialog.dart';
 import 'package:portfolio/src/localization/generated/locale_keys.g.dart';
 import 'package:portfolio/src/utils/launch_url_helper.dart';
 import 'package:portfolio/src/utils/scaffold_messenger_helper.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 class ResumeButton extends ConsumerStatefulWidget {
-  const ResumeButton({super.key, required this.resumes});
-
-  final List<Resume> resumes;
+  const ResumeButton({super.key});
 
   @override
   ConsumerState<ResumeButton> createState() => _ResumeButtonState();
@@ -76,30 +72,17 @@ class _ResumeButtonState extends ConsumerState<ResumeButton> {
   }
 
   Future<void> _onPressed(BuildContext context, WidgetRef ref) async {
-    if (widget.resumes.length > 1) {
-      showAdaptiveDialog(
-        barrierDismissible: true,
-        context: context,
-        builder: (context) => ResumeLanguageDialog(resumes: widget.resumes),
-      );
-    } else if (widget.resumes.length == 1) {
-      final resumeFirstUrl = widget.resumes.first.url;
-      if (resumeFirstUrl == null) {
-        ScaffoldMessengerHelper.showLaunchUrlError(context);
-      } else {
-        try {
-          await LaunchUrlHelper.launchURL(resumeFirstUrl);
-        } catch (e) {
-          if (context.mounted) {
-            ScaffoldMessengerHelper.showLaunchUrlError(
-              context,
-              url: resumeFirstUrl,
-            );
-          }
-        }
+    final resumeUrl = Uri.base.resolve('assets/cv/cv.pdf').toString();
+
+    try {
+      await LaunchUrlHelper.launchURL(resumeUrl);
+    } catch (e) {
+      if (context.mounted) {
+        ScaffoldMessengerHelper.showLaunchUrlError(
+          context,
+          url: resumeUrl,
+        );
       }
-    } else {
-      ScaffoldMessengerHelper.showLaunchUrlError(context);
     }
   }
 }

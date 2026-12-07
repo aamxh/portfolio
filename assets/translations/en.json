@@ -1,6 +1,6 @@
 {
     "name": "Mohammed Alsayed Ahmed",
-    "description": "Software Developer | Cybersecurity Enthusiast",
+    "description": "Software engineer | AI engineering Enthusiast",
     "subDescription": "Computer Science Student",
     "contacts": [
         {
@@ -45,7 +45,7 @@
         }
     ],
     "resumes": [],
-    "aboutDescription": "I am a third year computer science student who is passionate about designing and building \nsoftware as well as cybersecurity. With 3+ years of experience \nworking with the Flutter framework, and focusing on mobile apps, I have built numerous projects \nfrom simple user interfaces to real-world apps with complex state management architectures. \nI am driven by building meaningful products and contributing to innovative, challenging projects. Currently focusing on devops, cloud computing, and cybersecurity.",
+    "aboutDescription": "I am a third year computer science student who is passionate about architecturing \nsolid, scalable and clean software. With 3+ years of experience, \nworking mainly on mobile apps, I have built numerous projects \nfrom simple user interfaces to real-world apps featuring complex data flow. \nI am driven by building meaningful products and contributing to innovative, challenging projects. I am currently focusing on exploring DevOps, automation tools and AI engineering.",
     "experiences": [
         {
             "role": "NexTrace CTF Winner",
