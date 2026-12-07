@@ -1,6 +1,6 @@
 {
     "name": "Mohammed Alsayed Ahmed",
-    "description": "Développeur logiciel | Passionné de cybersécurité",
+    "description": "Ingénieur logiciel | Passionné d'ingénierie IA",
     "subDescription": "Étudiant en informatique",
     "contacts": [
         {
@@ -45,7 +45,7 @@
         }
     ],
     "resumes": [],
-    "aboutDescription": "Je suis étudiant en troisième année d'informatique et je suis passionné par la conception et le développement de logiciels, ainsi que par la cybersécurité. Avec plus de 3 ans d'expérience avec Flutter, en me concentrant sur les applications mobiles, j'ai réalisé de nombreux projets, des interfaces utilisateur simples aux applications réelles avec des architectures de gestion d'état complexes. Je suis animé par la création de produits utiles et par ma contribution à des projets innovants et stimulants. Je me concentre actuellement sur le DevOps, le cloud computing et la cybersécurité.",
+    "aboutDescription": "Je suis étudiant en troisième année d'informatique et passionné par la conception d'applications solides, évolutives et maintenables. Avec plus de 3 ans d'expérience, je travaille principalement sur des applications mobiles et j'ai réalisé de nombreux projets, des interfaces utilisateur simples aux applications réelles comportant des flux de données complexes. Je suis motivé par la création de produits utiles et la contribution à des projets innovants et stimulants. Je me concentre actuellement sur l'exploration du DevOps, des outils d'automatisation et de l'ingénierie IA.",
     "experiences": [
         {
             "role": "Vainqueur du CTF NexTrace",
