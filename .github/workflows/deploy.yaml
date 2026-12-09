@@ -45,6 +45,11 @@ jobs:
       - name: Build
         run: flutter build web --wasm --release --no-tree-shake-icons --base-href "${{ steps.set_base_href.outputs.base_href }}"
 
+      - name: Copy CV for direct public URL
+        run: |
+          mkdir -p build/web/assets/cv
+          cp assets/cv/cv.pdf build/web/assets/cv/cv.pdf
+
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
         if: github.ref == 'refs/heads/main'
