@@ -3,7 +3,7 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"main.dart.js": "935b62b562bd29a44ad0717a6a91d4b1",
+const RESOURCES = {"main.dart.js": "4fceee93d764900f9c13649d000e7612",
 "main.dart.mjs": "915b877afb9d73b0d1bdf1efecfe65c1",
 "canvaskit/canvaskit.wasm": "9b6a7830bf26959b200594729d73538e",
 "canvaskit/skwasm.js": "8060d46e9a4901ca9991edd3a26be4f0",
@@ -96,13 +96,13 @@ const RESOURCES = {"main.dart.js": "935b62b562bd29a44ad0717a6a91d4b1",
 "index.html": "25e0615eb36d4505fdc6dced6576d2dc",
 "/": "25e0615eb36d4505fdc6dced6576d2dc",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
-"main.dart.wasm": "5bbb9a26d76c67265d107b531ce6f3cb",
+"main.dart.wasm": "d90415414d0f68d5d12ddfbd767f026a",
 "version.json": "009c9e65172e010890f7f65fde438006",
 "icons/Icon-maskable-192.png": "3a01c05f5a0299feb1c2b4597bf9c657",
 "icons/Icon-maskable-512.png": "a9e5f75bed19237e146018bee3e2d8b6",
 "icons/Icon-192.png": "3a01c05f5a0299feb1c2b4597bf9c657",
 "icons/Icon-512.png": "a9e5f75bed19237e146018bee3e2d8b6",
-"flutter_bootstrap.js": "d1d18eaece136b7c6d7b3b1d4777daae",
+"flutter_bootstrap.js": "f18dfcd97ccef07a226373a04b4eb86c",
 "manifest.json": "3c00bfb5fa6c03e5efff656e896ed43c"};
 // The application shell files that are downloaded before a service worker can
 // start.
