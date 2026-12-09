@@ -7,7 +7,15 @@ class LaunchUrlHelper {
 
   static Future<void> launchURL(String url) async {
     try {
-      await launchUrl(Uri.parse(url));
+      final uri = Uri.parse(url);
+      final launched = await launchUrl(
+        uri,
+        webOnlyWindowName: '_blank',
+        mode: LaunchMode.externalApplication,
+      );
+      if (!launched) {
+        throw '${tr(LocaleKeys.openUrlError)} $url';
+      }
     } catch (e) {
       throw '${tr(LocaleKeys.openUrlError)} $url';
     }

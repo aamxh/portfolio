@@ -72,7 +72,7 @@ class _ResumeButtonState extends ConsumerState<ResumeButton> {
   }
 
   Future<void> _onPressed(BuildContext context, WidgetRef ref) async {
-    final resumeUrl = Uri.base.resolve('assets/cv/cv.pdf').toString();
+    final resumeUrl = Uri.base.resolve('assets/assets/cv/cv.pdf').toString();
 
     try {
       await LaunchUrlHelper.launchURL(resumeUrl);
